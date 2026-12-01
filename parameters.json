@@ -1,0 +1,13 @@
+{
+  "name": "diagonal_sym",
+  "symmetric": true,
+  "diagonal": true,
+  "initial_volume": 0.25,
+  "move_xy": 0.04,
+  "move_r": 0.005,
+  "beta_initial": 32,
+  "n_comp": 16,
+  "maxitr": 200,
+  "vol_con": 0.2,
+  "seed": 20261023
+}
